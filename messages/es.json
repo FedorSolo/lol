@@ -103,6 +103,7 @@
     ]
   },
   "expeditions": {
+    "priceOnRequest": "Precio a consultar",
     "eyebrow": "Próximas expediciones",
     "title1": "Elegí tu",
     "title2": "expedición",
@@ -372,6 +373,7 @@
     "durationLabel": "Duración",
     "seasonLabel": "Temporada",
     "groupSizeLabel": "Grupo",
+    "priceOnRequest": "Precio a consultar",
     "priceLabel": "Precio",
     "daysUnit": "días",
     "peopleUnit": "personas",

@@ -103,6 +103,7 @@
     ]
   },
   "expeditions": {
+    "priceOnRequest": "Цена по запросу",
     "eyebrow": "Ближайшие экспедиции",
     "title1": "Выбери свою",
     "title2": "экспедицию",
@@ -372,6 +373,7 @@
     "durationLabel": "Длительность",
     "seasonLabel": "Сезон",
     "groupSizeLabel": "Группа",
+    "priceOnRequest": "Цена по запросу",
     "priceLabel": "Цена",
     "daysUnit": "дней",
     "peopleUnit": "человек",

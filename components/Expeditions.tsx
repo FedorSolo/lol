@@ -78,11 +78,9 @@ export default function Expeditions({
                 className="group relative overflow-hidden bg-obsidian border border-white/10 rounded-xl flex flex-col"
               >
                 <PhotoCarousel photos={exp.photoUrls} fallbackIndex={i} alt={exp.title}>
-                  {exp.priceFrom != null && (
-                    <div className="absolute top-4 right-4 z-10 bg-obsidian/70 backdrop-blur-sm border border-white/10 px-3 py-1.5 font-mono text-xs text-snow">
-                      {exp.currency === "USD" ? "$" : exp.currency} {exp.priceFrom.toLocaleString("ru-RU")}
-                    </div>
-                  )}
+                  <div className="absolute top-4 right-4 z-10 bg-obsidian/70 backdrop-blur-sm border border-white/10 px-3 py-1.5 font-mono text-xs text-snow">
+                    {t("priceOnRequest")}
+                  </div>
                   <h3 className="absolute bottom-4 left-5 z-10 font-display font-bold uppercase text-3xl text-snow pointer-events-none">
                     {exp.title}
                   </h3>
