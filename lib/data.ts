@@ -49,7 +49,7 @@ export const expeditions = [
     duration: "18 дней",
     season: "Декабрь – февраль",
     spots: 8,
-    price: "от $7 900",
+    price: "По запросу",
     text: "Высочайшая вершина Западного и Южного полушарий. Главный экзамен для тела и головы.",
     image:
       "https://images.unsplash.com/photo-1587293852726-70cdb56c2866?q=80&w=1600&auto=format&fit=crop",
@@ -61,7 +61,7 @@ export const expeditions = [
     duration: "14 дней",
     season: "Ноябрь – март",
     spots: 6,
-    price: "от $8 400",
+    price: "По запросу",
     text: "Самый высокий действующий вулкан планеты. Разреженный воздух пустыни Атакама.",
     image:
       "https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=1600&auto=format&fit=crop",
@@ -73,7 +73,7 @@ export const expeditions = [
     duration: "3 дня",
     season: "Декабрь – апрель",
     spots: 10,
-    price: "от $4 200",
+    price: "По запросу",
     text: "Идеальный вулкан-конус для первого технического восхождения на кошках и с ледорубом.",
     image:
       "https://images.unsplash.com/photo-1522163182402-834f871fd851?q=80&w=1600&auto=format&fit=crop",
@@ -85,7 +85,7 @@ export const expeditions = [
     duration: "2 дня",
     season: "Круглый год",
     spots: 12,
-    price: "от $3 600",
+    price: "По запросу",
     text: "Проверочная вершина рядом с Мендосой — здесь мы тестируем готовность к высоте.",
     image:
       "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?q=80&w=1600&auto=format&fit=crop",
@@ -97,7 +97,7 @@ export const expeditions = [
     duration: "21 день",
     season: "Декабрь – февраль",
     spots: 4,
-    price: "от $9 200",
+    price: "По запросу",
     text: "Одна из самых удалённых шеститысячников мира. Для тех, кто уже прошёл Аконкагуа.",
     image:
       "https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?q=80&w=1600&auto=format&fit=crop",
