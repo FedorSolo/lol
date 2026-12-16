@@ -122,7 +122,7 @@ export default async function ExpeditionDetailPage({
     { icon: CalendarDays, label: t("durationLabel"), value: expedition.durationDays ? `${expedition.durationDays} ${t("daysUnit")}` : "—" },
     { icon: Users2, label: t("groupSizeLabel"), value: expedition.groupSizeMax ? `${expedition.groupSizeMax} ${t("peopleUnit")}` : "—" },
     { icon: CalendarDays, label: t("seasonLabel"), value: expedition.bestSeason ?? "—" },
-    { icon: Wallet, label: t("priceLabel"), value: expedition.priceFrom != null ? `${expedition.currency === "USD" ? "$" : expedition.currency} ${expedition.priceFrom.toLocaleString("ru-RU")}` : "—" },
+    { icon: Wallet, label: t("priceLabel"), value: t("priceOnRequest") },
   ];
 
   const pageUrl = `${SITE_URL}/${locale}/expeditions/${slug}`;
@@ -135,15 +135,6 @@ export default async function ExpeditionDetailPage({
     image: expedition.coverUrl ?? cover,
     url: pageUrl,
     provider: { "@type": "Organization", name: "CumbrePeak", url: SITE_URL },
-    ...(expedition.priceFrom != null && {
-      offers: {
-        "@type": "Offer",
-        price: expedition.priceFrom,
-        priceCurrency: expedition.currency,
-        url: pageUrl,
-        availability: "https://schema.org/InStock",
-      },
-    }),
     ...(expedition.durationDays && { duration: `P${expedition.durationDays}D` }),
     itinerary: {
       "@type": "ItemList",
